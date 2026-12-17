@@ -1,0 +1,2 @@
+# Optional plotting dependency for complex-region analysis
+matplotlib
