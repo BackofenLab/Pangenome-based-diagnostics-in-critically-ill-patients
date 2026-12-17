@@ -1,0 +1,4 @@
+sample_id	bam_directory
+SAMPLE_001	data/run_01/SAMPLE_001/bam_pass
+SAMPLE_002	data/run_01/SAMPLE_002/bam_pass
+SAMPLE_002	data/run_02/SAMPLE_002/bam_pass
