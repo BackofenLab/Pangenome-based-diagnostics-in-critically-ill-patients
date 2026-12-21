@@ -1,0 +1,2 @@
+sample_id	hap1_gfa	hap2_gfa	read_paths
+SAMPLE_001	assemblies/SAMPLE_001/sample.asm.dip.hap1.p_ctg.gfa	assemblies/SAMPLE_001/sample.asm.dip.hap2.p_ctg.gfa	reads/SAMPLE_001.fastq.gz
