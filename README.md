@@ -12,6 +12,8 @@ This repository contains the computational workflows used to investigate the add
 | [Variant_calling](Variant_calling/) | Sniffles2 cohort-level SV calling and comparison of Sniffles2, SWave and Human Pangenome Reference Consortium (HPRC) SV catalogues. |
 | [HPO_analysis](HPO_analysis/) | Read-based SV validation, HPO mapping, phenotype-based patient clustering, integrated SV–HPO analysis, and visualization. |
 | [ROH_analysis](ROH_analysis/) | Assembly-derived ROH detection using dipcall, autozygosity estimation, cross-reference concordance, chromosome painting, disease-gene representation, and permutation-based enrichment analysis. |
+| [Alphagenome](Alphagenome/) | bash script used to create the Alphagenome analysis files. Requires API input |
+
 ## Getting started
 
 The workflows are modular and are implemented primarily in Python and Bash. Each module provides scripts and, where available, installation instructions, configuration templates, and example inputs.
