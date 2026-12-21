@@ -1,0 +1,18 @@
+format-version: 1.2
+
+[Term]
+id: HP:0000118
+name: Phenotypic abnormality
+
+[Term]
+id: HP:9000001
+name: Synthetic phenotype A
+is_a: HP:0000118 ! Phenotypic abnormality
+
+[Term]
+id: HP:9000002
+name: Synthetic phenotype B
+is_a: HP:0000118 ! Phenotypic abnormality
+
+[Typedef]
+id: example

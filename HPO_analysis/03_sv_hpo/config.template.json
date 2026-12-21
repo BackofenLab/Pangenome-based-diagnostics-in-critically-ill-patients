@@ -1,0 +1,81 @@
+{
+  "paths": {
+    "sv_input_dir": "PATH_TO_SV_INPUT_DIR",
+    "sv_input_file": "PATH_TO_SV_INPUT_FILE",
+    "output_dir": "example_output",
+    "patient_hpo": "PATH_TO_PATIENT_HPO",
+    "sample_metadata": "PATH_TO_SAMPLE_METADATA",
+    "hpo_obo": "PATH_TO_HPO_OBO",
+    "gene_hpo_tsv": "PATH_TO_GENE_HPO_TSV",
+    "gene_pathway_tsv": "PATH_TO_GENE_PATHWAY_TSV",
+    "gencode_gtf": "PATH_TO_GENCODE_GTF",
+    "hpo_clustering_results_dir": "PATH_TO_HPO_CLUSTERING_RESULTS_DIR"
+  },
+  "analysis": {
+    "rare_carrier_af_max": 0.1,
+    "min_carrier_bam_svq": 90,
+    "allowed_event_tiers": [
+      "VERY_HIGH",
+      "HIGH",
+      "REVIEW"
+    ],
+    "fail_validity_below": 30,
+    "fail_artifact_at_or_above": 60,
+    "top_n": 30,
+    "dpi": 180,
+    "convergence_scope": "HPO_CLUSTERS_ONLY",
+    "bam_qc_source": "SV_INPUT_TABLE",
+    "separate_bam_qc_join": false
+  },
+  "runtime": {
+    "keep_internal_work": false,
+    "sv_input_qc_fail_on_error": true,
+    "precomputed_hpo_groups_are_authoritative": true
+  },
+  "visualization": {
+    "full_plot_suite": true,
+    "save_svg": true,
+    "group_top_n": 20,
+    "group_top_plot_n": 10,
+    "group_permutations": 5000,
+    "group_bootstraps": 1000,
+    "individual_top_n": 20,
+    "individual_top_plot_n": 10,
+    "individual_permutations": 5000,
+    "patient_hpo_heatmap_max_terms": 40,
+    "exact_hpo_heatmap_max_terms": 50,
+    "broad_hpo_heatmap_max_terms": 50
+  },
+  "genomic_validation": {
+    "enabled": true,
+    "gtf_path": "PATH_TO_GENCODE_GTF",
+    "bin_size": 100000,
+    "include_cds": true
+  },
+  "pathway_analysis": {
+    "enabled": true,
+    "top_gene_n": 20,
+    "min_background_genes": 2,
+    "min_query_overlap": 2,
+    "interpretation": "EXPLORATORY_ONLY; Reactome enrichment is calculated after group gene ranking and never changes gene ranks."
+  },
+  "precomputed_hpo_clustering": {
+    "authoritative": true,
+    "winner_method": "Organ-system Jaccard",
+    "clustering": "average-linkage hierarchical clustering",
+    "selected_k": 6,
+    "source": "precomputed_hpo_clustering/results/patient_clusters.csv",
+    "recompute": false
+  },
+  "hpo_cluster_analysis": {
+    "min_shared_patients": 2,
+    "group_consensus_min_fraction": 0.25,
+    "group_consensus_min_patients": 2,
+    "group_gene_similarity_threshold": 0.5,
+    "top_hierarchy_terms_per_cluster": 4,
+    "top_primary_traits": 5,
+    "cluster_source": "PRECOMPUTED_HPO_BUNDLE",
+    "recompute_patient_clusters": false,
+    "similarity_source": "PRECOMPUTED_ORGAN_SYSTEM_JACCARD"
+  }
+}

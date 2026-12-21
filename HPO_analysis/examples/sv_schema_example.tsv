@@ -1,0 +1,2 @@
+SV_chrom	SV_start	SV_end	SV_type	Gene_name	SAMPLE_001
+chrSynthetic	1000	1100	DEL	GENE_EXAMPLE_A	0/1

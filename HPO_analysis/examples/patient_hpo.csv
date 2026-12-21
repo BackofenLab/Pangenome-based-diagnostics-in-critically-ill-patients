@@ -1,0 +1,5 @@
+patient_id,phrase,hpo_term
+1,Synthetic phenotype A,HP:9000001
+2,Synthetic phenotype B,HP:9000002
+3,Synthetic phenotype A,HP:9000001
+4,Synthetic phenotype B,HP:9000002

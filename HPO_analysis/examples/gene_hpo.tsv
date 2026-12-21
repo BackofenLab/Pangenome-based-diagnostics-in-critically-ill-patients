@@ -1,0 +1,3 @@
+Gene_name	hpo_id	hpo_term	similarity	best_for_phrase
+GENE_EXAMPLE_A	HP:9000001	Synthetic phenotype A	1.0	True
+GENE_EXAMPLE_B	HP:9000002	Synthetic phenotype B	1.0	True
